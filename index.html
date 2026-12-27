@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>444 Sanctuary</title>
+<meta name="description" content="Resonant tones for protection, wealth attraction and the theta state, with a manifestation portal, Grabovoi codes and Psalms 23 and 35.">
+<meta name="theme-color" content="#0a1320">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="444 Sanctuary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: one night-sky world, single theme. Gold light on midnight ink. Layout: one centred column, the tone player first, codes grid second, psalms as two reading columns. */
+:root{color-scheme:dark;--ink:#0a1320;--deep:#111c2e;--raise:#17253b;--gold:#e2b965;--halo:#f7e9c6;--text:#e9e4d8;--mute:#94a1b5;--line:rgba(226,185,101,.24);
+--display:"Cormorant Garamond",Georgia,"Times New Roman",serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;background:var(--ink);color:var(--text);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+main{max-width:1040px;margin:0 auto;padding:env(safe-area-inset-top) max(20px,env(safe-area-inset-right)) calc(120px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:64px}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0;line-height:1.1}
+h2{font-size:clamp(28px,5vw,38px)}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--halo);outline-offset:3px}
+.lede{color:var(--mute);max-width:60ch}
+.sec-head{display:flex;flex-direction:column;gap:8px;margin-bottom:24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.top{padding-top:36px;display:flex;flex-direction:column;gap:10px}
+.top .mark{font:500 13px/1 var(--mono);letter-spacing:.28em;color:var(--gold)}
+.top h1{font-size:clamp(40px,9vw,68px);letter-spacing:-.01em}
+.top h1 em{font-style:italic;font-weight:500;color:var(--halo)}
+</style>
+<header class="top">
+  <div class="mark">4 · 4 · 4</div>
+  <h1>444 <em>Sanctuary</em></h1>
+  <p class="lede">Tones for protection, wealth attraction and the theta state, a portal for your manifestation, codes to hold in mind, and two psalms to read while it plays.</p>
+</header>
+
+<style>
+.player{background:linear-gradient(180deg,var(--deep),var(--ink));border:1px solid var(--line);border-radius:28px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.stage{position:relative;aspect-ratio:1;width:100%;max-width:400px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(247,233,198,.16),rgba(226,185,101,.05) 42%,transparent 68%)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:0 18%;pointer-events:none}
+.core .hz{font:500 clamp(30px,8vw,44px)/1 var(--mono);color:var(--halo);letter-spacing:.02em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.core .hz.code{font-size:clamp(18px,4.6vw,26px);letter-spacing:.08em}
+.core .sub{font-size:13px;color:var(--mute);letter-spacing:.04em}
+.core .intent{font:italic 500 clamp(15px,3.6vw,19px)/1.25 var(--display);color:var(--text);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.core .intent:empty{display:none}
+.controls{display:flex;flex-direction:column;gap:22px;min-width:0}
+.go{display:flex;align-items:center;gap:16px}
+#play{width:76px;height:76px;flex:none;border-radius:50%;border:0;background:var(--gold);color:var(--ink);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(226,185,101,.14);transition:transform .15s,box-shadow .3s}
+#play:hover{transform:scale(1.04)}
+#play[aria-pressed="true"]{box-shadow:0 0 0 12px rgba(226,185,101,.2),0 0 44px rgba(226,185,101,.5)}
+#play svg{width:28px;height:28px;fill:currentColor}
+#play .i-pause,#play[aria-pressed="true"] .i-play{display:none}
+#play[aria-pressed="true"] .i-pause{display:block}
+.clock{display:flex;flex-direction:column;gap:2px}
+.clock b{font:500 34px/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--text)}
+.clock span{font-size:13px;color:var(--mute)}
+.group{display:flex;flex-direction:column;gap:10px;border:0;padding:0;margin:0;min-width:0}
+.group legend,.group label{font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:0;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 14px;font-size:14px;line-height:1.2;text-align:left;transition:background .2s,border-color .2s}
+.chip small{display:block;font-size:12px;color:var(--mute)}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:600}
+.chip[aria-pressed="true"] small{color:rgba(10,19,32,.72)}
+#vol{width:100%;accent-color:var(--gold);height:28px;margin:0}
+.hint{font-size:13px;color:var(--mute)}
+@media (max-width:760px){.player{grid-template-columns:minmax(0,1fr);padding:20px;gap:24px}.stage{max-width:320px}}
+</style>
+<section class="player" id="player" aria-label="Tone player">
+  <div class="stage">
+    <canvas id="geo" aria-hidden="true"></canvas>
+    <div class="core">
+      <div class="hz" id="coreMain">444 Hz</div>
+      <div class="sub" id="coreSub">Press play to begin</div>
+      <div class="intent" id="coreIntent"></div>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="go">
+      <button id="play" type="button" aria-pressed="false" aria-label="Play the tone">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg>
+      </button>
+      <div class="clock"><b id="time">4:44</b><span id="timeLabel">Session length</span></div>
+    </div>
+    <fieldset class="group">
+      <legend>Program</legend>
+      <div class="chips" id="modes">
+        <button class="chip" type="button" data-mode="pure" aria-pressed="true">Protection<small>444 Hz pure tone</small></button>
+        <button class="chip" type="button" data-mode="harmonic" aria-pressed="false">Protection, full<small>222 · 444 · 888 Hz</small></button>
+        <button class="chip" type="button" data-mode="wealth" aria-pressed="false">Wealth attraction<small>888 Hz over 444</small></button>
+        <button class="chip" type="button" data-mode="theta" aria-pressed="false">Theta state<small>4.44 Hz binaural beat</small></button>
+      </div>
+    </fieldset>
+    <fieldset class="group">
+      <legend>Length</legend>
+      <div class="chips" id="lengths">
+        <button class="chip" type="button" data-sec="284" aria-pressed="true">4:44</button>
+        <button class="chip" type="button" data-sec="444" aria-pressed="false">7:24<small>444 seconds</small></button>
+        <button class="chip" type="button" data-sec="0" aria-pressed="false">Open</button>
+      </div>
+    </fieldset>
+    <div class="group">
+      <label for="vol">Volume</label>
+      <input id="vol" type="range" min="0" max="100" value="30">
+    </div>
+    <p class="hint" id="hint">Starts quietly and fades in. On a phone, switch off silent mode. Theta needs headphones, and is for sitting or lying still, never for driving.</p>
+  </div>
+</section>
+
+<style>
+.codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.code{display:flex;flex-direction:column;gap:8px;text-align:left;background:var(--deep);border:1px solid rgba(148,161,181,.18);border-radius:16px;padding:18px;min-width:0;transition:border-color .2s,background .2s}
+.code:hover{border-color:var(--gold)}
+.code .num{font:500 22px/1.2 var(--mono);letter-spacing:.06em;color:var(--halo);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.code .for{font-size:15px}
+.code .act{font-size:12px;color:var(--mute);margin-top:auto;padding-top:6px}
+.code[aria-pressed="true"]{background:var(--raise);border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+.code[aria-pressed="true"] .act{color:var(--gold)}
+</style>
+<style>
+.portal{border:1px solid var(--line);border-radius:28px;padding:24px;background:radial-gradient(120% 140% at 50% 0%,rgba(226,185,101,.1),transparent 60%),var(--deep)}
+.portal textarea{width:100%;min-height:96px;resize:vertical;background:var(--ink);color:var(--text);border:1px solid rgba(148,161,181,.3);border-radius:16px;padding:14px 16px;font:italic 500 22px/1.35 var(--display)}
+.portal textarea::placeholder{color:var(--mute)}
+.portal textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
+.portal .row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.btn{border-radius:999px;padding:12px 22px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);font-weight:600}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.portal .count{margin-left:auto;font:400 13px/1 var(--mono);color:var(--mute);font-variant-numeric:tabular-nums}
+</style>
+<section class="portal" aria-labelledby="portalH">
+  <div class="sec-head">
+    <h2 id="portalH">Manifestation portal</h2>
+    <p class="lede">Type what you are calling in, in the present tense, as if it is already yours. Send it and it sits at the centre of the sound while the program plays.</p>
+  </div>
+  <label for="intent" class="hint">Your manifestation</label>
+  <textarea id="intent" maxlength="140" placeholder="I am safe, provided for, and open to receive."></textarea>
+  <div class="row">
+    <button class="btn" type="button" id="send">Send into the portal</button>
+    <button class="btn ghost" type="button" id="clear">Clear</button>
+    <span class="count" id="count">0 / 140</span>
+  </div>
+</section>
+
+<section aria-labelledby="codesH">
+  <div class="sec-head">
+    <h2 id="codesH">Grabovoi codes for protection</h2>
+    <p class="lede">Tap a code to place it at the centre of the tone and copy it. Practitioners read the digits one at a time, or picture them in a sphere of light, while holding the intention.</p>
+  </div>
+  <div class="codes">
+    <button class="code" type="button" data-code="71931" aria-pressed="false"><span class="num">71931</span><span class="for">Protection from any negativity</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="4748132148" aria-pressed="false"><span class="num">4748132148</span><span class="for">Stop negativity at once</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="19751" aria-pressed="false"><span class="num">19751</span><span class="for">Turn negative into positive</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="4142189" aria-pressed="false"><span class="num">4142189</span><span class="for">Protect your home and your energy</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="918794" aria-pressed="false"><span class="num">918794</span><span class="for">Defence against negativity</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="914 418 719" aria-pressed="false"><span class="num">914 418 719</span><span class="for">Strengthen the aura</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="14111963" aria-pressed="false"><span class="num">14111963</span><span class="for">Safe travel</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="71042" aria-pressed="false"><span class="num">71042</span><span class="for">Harmonise the present</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="1001105010" aria-pressed="false"><span class="num">1001105010</span><span class="for">Inner peace, a peaceful home</span><span class="act">Tap to focus and copy</span></button>
+  </div>
+</section>
+
+<style>
+.psalms{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.psalm h3{font-size:30px;color:var(--halo)}
+.psalm .by{font:italic 500 18px/1.3 var(--display);color:var(--mute);margin:4px 0 18px}
+.psalm .v{font:500 20px/1.5 var(--display);margin-bottom:12px;padding-left:2.1em;position:relative;max-width:34em}
+.psalm .v sup{position:absolute;left:0;top:.5em;font:500 12px/1 var(--mono);color:var(--gold);width:1.7em;text-align:right}
+.psalm.first{position:sticky;top:20px}
+.credit{font-size:13px;color:var(--mute);margin-top:24px}
+@media (max-width:760px){.psalms{grid-template-columns:minmax(0,1fr)}.psalm.first{position:static}}
+</style>
+<section aria-labelledby="wealthH">
+  <div class="sec-head">
+    <h2 id="wealthH">Grabovoi codes for wealth attraction</h2>
+    <p class="lede">Pair one with the Wealth attraction program. Tap to place it at the centre and copy it.</p>
+  </div>
+  <div class="codes">
+    <button class="code" type="button" data-code="318 798" aria-pressed="false"><span class="num">318 798</span><span class="for">Wealth attraction</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="520 741 8" aria-pressed="false"><span class="num">520 741 8</span><span class="for">Unexpected money</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="318 612 518 714" aria-pressed="false"><span class="num">318 612 518 714</span><span class="for">Constant flow of money</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="719 318 52" aria-pressed="false"><span class="num">719 318 52</span><span class="for">Financial independence</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="918 794 818" aria-pressed="false"><span class="num">918 794 818</span><span class="for">Prosperity and success</span><span class="act">Tap to focus and copy</span></button>
+    <button class="code" type="button" data-code="6135455" aria-pressed="false"><span class="num">6135455</span><span class="for">Remove money blockages</span><span class="act">Tap to focus and copy</span></button>
+  </div>
+</section>
+
+<section aria-labelledby="psH">
+  <div class="sec-head">
+    <h2 id="psH">Psalms of shelter and defence</h2>
+    <p class="lede">Psalm 23 for peace under protection. Psalm 35 for when you need someone to fight your corner.</p>
+  </div>
+  <div class="psalms">
+    <article class="psalm first"><h3>Psalm 23</h3><p class="by">A Psalm by David.</p>
+<p class="v"><sup>1</sup>The LORD is my shepherd;<br>I shall lack nothing.</p>
+<p class="v"><sup>2</sup>He makes me lie down in green pastures.<br>He leads me beside still waters.</p>
+<p class="v"><sup>3</sup>He restores my soul.<br>He guides me in the paths of righteousness for his name’s sake.</p>
+<p class="v"><sup>4</sup>Even though I walk through the valley of the shadow of death,<br>I will fear no evil, for you are with me.<br>Your rod and your staff,<br>they comfort me.</p>
+<p class="v"><sup>5</sup>You prepare a table before me<br>in the presence of my enemies.<br>You anoint my head with oil.<br>My cup runs over.</p>
+<p class="v"><sup>6</sup>Surely goodness and loving kindness shall follow me all the days of my life,<br>and I will dwell in the LORD’s house forever.</p>
+    </article>
+    <article class="psalm"><h3>Psalm 35</h3><p class="by">By David.</p>
+<p class="v"><sup>1</sup>Contend, LORD, with those who contend with me.<br>Fight against those who fight against me.</p>
+<p class="v"><sup>2</sup>Take hold of shield and buckler,<br>and stand up for my help.</p>
+<p class="v"><sup>3</sup>Brandish the spear and block those who pursue me.<br>Tell my soul, “I am your salvation.”</p>
+<p class="v"><sup>4</sup>Let those who seek after my soul be disappointed and brought to dishonour.<br>Let those who plot my ruin be turned back and confounded.</p>
+<p class="v"><sup>5</sup>Let them be as chaff before the wind,<br>the LORD’s angel driving them on.</p>
+<p class="v"><sup>6</sup>Let their way be dark and slippery,<br>the LORD’s angel pursuing them.</p>
+<p class="v"><sup>7</sup>For without cause they have hidden their net in a pit for me.<br>Without cause they have dug a pit for my soul.</p>
+<p class="v"><sup>8</sup>Let destruction come on him unawares.<br>Let his net that he has hidden catch himself.<br>Let him fall into that destruction.</p>
+<p class="v"><sup>9</sup>My soul shall be joyful in the LORD.<br>It shall rejoice in his salvation.</p>
+<p class="v"><sup>10</sup>All my bones shall say, “LORD, who is like you,<br>who delivers the poor from him who is too strong for him;<br>yes, the poor and the needy from him who robs him?”</p>
+<p class="v"><sup>11</sup>Unrighteous witnesses rise up.<br>They ask me about things that I don’t know about.</p>
+<p class="v"><sup>12</sup>They reward me evil for good,<br>to the bereaving of my soul.</p>
+<p class="v"><sup>13</sup>But as for me, when they were sick, my clothing was sackcloth.<br>I afflicted my soul with fasting.<br>My prayer returned into my own bosom.</p>
+<p class="v"><sup>14</sup>I behaved myself as though it had been my friend or my brother.<br>I bowed down mourning, as one who mourns his mother.</p>
+<p class="v"><sup>15</sup>But in my adversity, they rejoiced, and gathered themselves together.<br>The attackers gathered themselves together against me, and I didn’t know it.<br>They tore at me, and didn’t cease.</p>
+<p class="v"><sup>16</sup>Like the profane mockers in feasts,<br>they gnashed their teeth at me.</p>
+<p class="v"><sup>17</sup>Lord, how long will you look on?<br>Rescue my soul from their destruction,<br>my precious life from the lions.</p>
+<p class="v"><sup>18</sup>I will give you thanks in the great assembly.<br>I will praise you amongst many people.</p>
+<p class="v"><sup>19</sup>Don’t let those who are my enemies wrongfully rejoice over me;<br>neither let those who hate me without a cause wink their eyes.</p>
+<p class="v"><sup>20</sup>For they don’t speak peace,<br>but they devise deceitful words against those who are quiet in the land.</p>
+<p class="v"><sup>21</sup>Yes, they opened their mouth wide against me.<br>They said, “Aha! Aha! Our eye has seen it!”</p>
+<p class="v"><sup>22</sup>You have seen it, LORD. Don’t keep silent.<br>Lord, don’t be far from me.</p>
+<p class="v"><sup>23</sup>Wake up! Rise up to defend me, my God!<br>My Lord, contend for me!</p>
+<p class="v"><sup>24</sup>Vindicate me, LORD my God, according to your righteousness.<br>Don’t let them gloat over me.</p>
+<p class="v"><sup>25</sup>Don’t let them say in their heart, “Aha! That’s the way we want it!”<br>Don’t let them say, “We have swallowed him up!”</p>
+<p class="v"><sup>26</sup>Let them be disappointed and confounded together who rejoice at my calamity.<br>Let them be clothed with shame and dishonour who magnify themselves against me.</p>
+<p class="v"><sup>27</sup>Let those who favour my righteous cause shout for joy and be glad.<br>Yes, let them say continually, “May the LORD be magnified,<br>who has pleasure in the prosperity of his servant!”</p>
+<p class="v"><sup>28</sup>My tongue shall talk about your righteousness and about your praise all day long.</p>
+    </article>
+  </div>
+  <p class="credit">Text: World English Bible, British Edition (public domain).</p>
+</section>
+
+<style>
+.note{border-top:1px solid var(--line);padding-top:24px;color:var(--mute);font-size:14px;max-width:70ch;display:flex;flex-direction:column;gap:8px}
+.dock{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px;box-shadow:0 10px 30px rgba(0,0,0,.45);font-size:14px}
+.dock button{width:40px;height:40px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);display:grid;place-items:center}
+.dock svg{width:16px;height:16px;fill:currentColor}
+.dock .i-pause,.dock button[aria-pressed="true"] .i-play{display:none}
+.dock button[aria-pressed="true"] .i-pause{display:block}
+.dock b{font:500 14px/1 var(--mono);font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--halo);color:var(--ink);font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s}
+.toast.on{opacity:1}
+</style>
+<footer class="note">
+  <p>This is a space for prayer, focus and intention. The tones, the angel numbers, theta beats and the Grabovoi codes come from spiritual practice; none is proven to protect, heal or bring money, and code lists differ between sources.</p>
+  <p>Keep the volume comfortable, and stop if the tone feels unpleasant.</p>
+</footer>
+</main>
+
+<div class="dock" aria-label="Tone control">
+  <button id="dockPlay" type="button" aria-pressed="false" aria-label="Play or pause the tone">
+    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg>
+  </button>
+  <span id="dockLabel">444 Hz</span><b id="dockTime">4:44</b>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var playBtn=$('play'),dockBtn=$('dockPlay'),timeEl=$('time'),dockTime=$('dockTime'),timeLabel=$('timeLabel');
+  var coreMain=$('coreMain'),coreSub=$('coreSub'),vol=$('vol'),hint=$('hint'),toast=$('toast');
+  var AC=window.AudioContext||window.webkitAudioContext;
+  var ctx=null,master=null,analyser=null,voice=null,wave=null;
+  var playing=false,mode='pure',sessionSec=284,startedAt=0,tick=null,stopTimer=null,focusCode=null;
+  var MODE_NAME={pure:'Pure 444 Hz',harmonic:'222 · 444 · 888 Hz',wealth:'888 Hz wealth tone',theta:'4.44 Hz theta beat'};
+  var MODE_HZ={pure:'444 Hz',harmonic:'444 Hz',wealth:'888 Hz',theta:'4.44 Hz'};
+  var intent='',intentEl=$('intent'),coreIntent=$('coreIntent'),countEl=$('count'),dockLabel=$('dockLabel');
+
+  try{var s=JSON.parse(localStorage.getItem('sanctuary444')||'{}');
+    if(s.mode&&MODE_NAME[s.mode])mode=s.mode;
+    if(typeof s.sec==='number'&&[284,444,0].indexOf(s.sec)>-1)sessionSec=s.sec;
+    if(typeof s.vol==='number')vol.value=Math.max(0,Math.min(100,s.vol));
+    if(typeof s.draft==='string')intentEl.value=s.draft.slice(0,140);
+    if(typeof s.intent==='string')intent=s.intent.slice(0,140);
+  }catch(e){}
+  function save(){try{localStorage.setItem('sanctuary444',JSON.stringify({mode:mode,sec:sessionSec,vol:+vol.value,draft:intentEl.value,intent:intent}))}catch(e){}}
+
+  function fmt(sec){sec=Math.max(0,Math.round(sec));return Math.floor(sec/60)+':'+('0'+sec%60).slice(-2)}
+  function level(){var v=+vol.value/100;return v*v*0.5}
+
+  function makeVoice(m){
+    var out=ctx.createGain();out.gain.value=0;out.connect(master);
+    var oscs=[];
+    function osc(freq,gain,dest,ch){
+      var o=ctx.createOscillator(),g=ctx.createGain();
+      o.type='sine';o.frequency.value=freq;g.gain.value=gain;o.connect(g);
+      if(ch==null)g.connect(dest);else g.connect(dest,0,ch);
+      o.start();oscs.push(o);return g;
+    }
+    if(m==='pure'){osc(444,0.8,out)}
+    else if(m==='harmonic'){
+      osc(222,0.42,out);osc(444,0.5,out);osc(444.6,0.16,out);osc(666,0.07,out);osc(888,0.1,out);
+      var breathe=ctx.createGain();breathe.gain.value=0.12;
+      var lfo=ctx.createOscillator();lfo.frequency.value=0.074;lfo.connect(breathe);breathe.connect(out.gain);lfo.start();oscs.push(lfo);
+    }else if(m==='wealth'){
+      osc(222,0.26,out);osc(444,0.42,out);osc(888,0.26,out);osc(888.8,0.09,out);osc(1332,0.035,out);
+      var swell=ctx.createGain();swell.gain.value=0.14;
+      var lfo2=ctx.createOscillator();lfo2.frequency.value=0.088;lfo2.connect(swell);swell.connect(out.gain);lfo2.start();oscs.push(lfo2);
+    }else{
+      var merger=ctx.createChannelMerger(2);merger.connect(out);
+      osc(222,0.75,merger,0);osc(226.44,0.75,merger,1);
+      osc(111,0.2,merger,0);osc(111,0.2,merger,1);
+    }
+    return {out:out,oscs:oscs};
+  }
+  function fadeVoice(v,to,secs){var t=ctx.currentTime;v.out.gain.cancelScheduledValues(t);v.out.gain.setValueAtTime(v.out.gain.value,t);v.out.gain.linearRampToValueAtTime(to,t+secs)}
+  function killVoice(v,after){setTimeout(function(){v.oscs.forEach(function(o){try{o.stop()}catch(e){}});try{v.out.disconnect()}catch(e){}},after)}
+
+  function start(){
+    if(!AC){hint.textContent='This browser cannot play generated sound. Try a current version of Safari or Chrome.';return}
+    try{
+      if(!ctx){ctx=new AC();master=ctx.createGain();analyser=ctx.createAnalyser();analyser.fftSize=1024;wave=new Uint8Array(analyser.fftSize);master.connect(analyser);analyser.connect(ctx.destination)}
+      clearTimeout(stopTimer);
+      var p=ctx.resume();if(p&&p.catch)p.catch(function(){});
+      master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(level(),ctx.currentTime);
+      if(voice){killVoice(voice,0)}
+      voice=makeVoice(mode);fadeVoice(voice,1,2.5);
+    }catch(e){hint.textContent='The sound could not start. Tap play again, and check the phone is not on silent.';return}
+    playing=true;startedAt=Date.now();
+    clearInterval(tick);tick=setInterval(update,250);
+    render();update();
+  }
+  function stop(done){
+    if(!playing)return;playing=false;clearInterval(tick);
+    if(voice){var v=voice;voice=null;fadeVoice(v,0,1.4);killVoice(v,1600)}
+    stopTimer=setTimeout(function(){if(!playing&&ctx&&ctx.suspend){var p=ctx.suspend();if(p&&p.catch)p.catch(function(){})}},1800);
+    render();
+    if(done){coreSub.textContent='Session complete'}
+  }
+  function update(){
+    var el=(Date.now()-startedAt)/1000;
+    if(sessionSec&&el>=sessionSec){stop(true);return}
+    var show=sessionSec?fmt(sessionSec-el):fmt(el);
+    timeEl.textContent=show;dockTime.textContent=show;
+  }
+  function render(){
+    [playBtn,dockBtn].forEach(function(b){b.setAttribute('aria-pressed',playing?'true':'false')});
+    playBtn.setAttribute('aria-label',playing?'Pause the tone':'Play the tone');
+    dockLabel.textContent=MODE_HZ[mode];coreIntent.textContent=intent?'\u201c'+intent+'\u201d':'';
+    if(!playing){var rest=sessionSec?fmt(sessionSec):'0:00';timeEl.textContent=rest;dockTime.textContent=rest}
+    timeLabel.textContent=playing?(sessionSec?'Remaining':'Elapsed'):(sessionSec?'Session length':'Open session');
+    if(focusCode){coreMain.textContent=focusCode;coreMain.className='hz code';coreSub.textContent=playing?'Held in '+MODE_NAME[mode]:'Press play to hold it in the tone'}
+    else{coreMain.textContent=MODE_HZ[mode];coreMain.className='hz';coreSub.textContent=playing?MODE_NAME[mode]:'Press play to begin'}
+  }
+  function toggle(){playing?stop(false):start()}
+  playBtn.addEventListener('click',toggle);dockBtn.addEventListener('click',toggle);
+
+  function press(group,btn){Array.prototype.forEach.call(group.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')})}
+  var modesEl=$('modes'),lengthsEl=$('lengths'),codeBtns=document.querySelectorAll('.code');
+  press(modesEl,modesEl.querySelector('[data-mode="'+mode+'"]'));
+  press(lengthsEl,lengthsEl.querySelector('[data-sec="'+sessionSec+'"]'));
+  modesEl.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;mode=b.dataset.mode;press(modesEl,b);save();
+    if(playing&&ctx){var old=voice;voice=makeVoice(mode);fadeVoice(voice,1,1);if(old){fadeVoice(old,0,1);killVoice(old,1200)}}
+    render();
+  });
+  lengthsEl.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;sessionSec=+b.dataset.sec;press(lengthsEl,b);save();
+    if(playing){startedAt=Date.now();update()}render();
+  });
+  vol.addEventListener('input',function(){save();if(ctx&&master)master.gain.setTargetAtTime(level(),ctx.currentTime,0.05)});
+
+  var toastT;function say(msg){toast.textContent=msg;toast.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('on')},1600)}
+  Array.prototype.forEach.call(codeBtns,function(b){b.addEventListener('click',function(){
+    var on=b.getAttribute('aria-pressed')==='true';
+    Array.prototype.forEach.call(codeBtns,function(x){x.setAttribute('aria-pressed','false');x.querySelector('.act').textContent='Tap to focus and copy'});
+    if(on){focusCode=null;render();return}
+    b.setAttribute('aria-pressed','true');b.querySelector('.act').textContent='In focus. Tap again to release';
+    focusCode=b.dataset.code;render();
+    try{navigator.clipboard.writeText(focusCode).then(function(){say('Copied '+focusCode)},function(){say('In focus')})}catch(err){say('In focus')}
+  })});
+
+  function count(){countEl.textContent=intentEl.value.length+' / 140'}
+  intentEl.addEventListener('input',function(){count();save()});
+  $('send').addEventListener('click',function(){
+    var v=intentEl.value.replace(/\s+/g,' ').trim();
+    if(!v){say('Type your manifestation first');intentEl.focus();return}
+    intent=v;save();if(!playing)start();else render();
+    say('Sent into the portal');
+    try{$('player').scrollIntoView({behavior:still?'auto':'smooth',block:'start'})}catch(e){}
+  });
+  $('clear').addEventListener('click',function(){intentEl.value='';intent='';count();save();render()});
+  count();
+  try{var hot=window.claude&&window.claude.hot;if(hot){hot.snapshot(function(){return {draft:intentEl.value,intent:intent}});hot.ready(function(d){if(d&&typeof d.draft==='string'){intentEl.value=d.draft;intent=typeof d.intent==='string'?d.intent:intent;count();render()}})}}catch(e){}
+
+  /* 4-4-4 geometry: three rings, four points each */
+  var cv=$('geo'),g=cv.getContext('2d'),W=0,still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){var r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);W=r.width;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);g.setTransform(d,0,0,d,0,0)}
+  var RINGS=[{r:.46,spd:.05,a:.9},{r:.36,spd:-.08,a:.6},{r:.27,spd:.12,a:.4}];
+  function draw(now){
+    var t=still?0:now/1000,c=W/2,amp=0;
+    g.clearRect(0,0,W,W);
+    if(playing&&analyser){
+      analyser.getByteTimeDomainData(wave);
+      g.beginPath();
+      var n=180,step=Math.floor(wave.length/n);
+      for(var i=0;i<=n;i++){var s=(wave[(i%n)*step]-128)/128;amp=Math.max(amp,Math.abs(s));var a=i/n*Math.PI*2,rr=W*.49+s*W*.05;var x=c+Math.cos(a)*rr,y=c+Math.sin(a)*rr;i?g.lineTo(x,y):g.moveTo(x,y)}
+      g.strokeStyle='rgba(247,233,198,.55)';g.lineWidth=1.2;g.stroke();
+    }
+    var pulse=playing?1+Math.sin(t*2.2)*.012:1;
+    RINGS.forEach(function(R,k){
+      var rad=W*R.r*pulse,rot=t*R.spd+k*Math.PI/8+Math.PI/4;
+      g.beginPath();g.arc(c,c,rad,0,Math.PI*2);g.strokeStyle='rgba(226,185,101,'+(.16+(playing?.1:0))+')';g.lineWidth=1;g.stroke();
+      g.beginPath();
+      for(var j=0;j<4;j++){var a=rot+j*Math.PI/2,x=c+Math.cos(a)*rad,y=c+Math.sin(a)*rad;j?g.lineTo(x,y):g.moveTo(x,y)}
+      g.closePath();g.strokeStyle='rgba(226,185,101,'+R.a*(playing?.75:.45)+')';g.lineWidth=1.1;g.stroke();
+      for(var j2=0;j2<4;j2++){var a2=rot+j2*Math.PI/2,x2=c+Math.cos(a2)*rad,y2=c+Math.sin(a2)*rad,d=playing?4.5:3.5;
+        g.save();g.translate(x2,y2);g.rotate(a2+Math.PI/4);g.fillStyle=playing?'#f7e9c6':'#e2b965';g.fillRect(-d/2,-d/2,d,d);g.restore()}
+    });
+    if(!still)requestAnimationFrame(draw);
+  }
+  size();window.addEventListener('resize',function(){size();if(still)draw(0)});
+  render();
+  if(still)draw(0);else requestAnimationFrame(draw);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&playing)update()});
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

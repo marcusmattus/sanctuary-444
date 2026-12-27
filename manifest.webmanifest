@@ -1,0 +1,25 @@
+{
+ "name": "444 Sanctuary",
+ "short_name": "444",
+ "description": "Resonant tones for protection, wealth attraction and the theta state, with a manifestation portal, Grabovoi codes and Psalms 23 and 35.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0a1320",
+ "theme_color": "#0a1320",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
